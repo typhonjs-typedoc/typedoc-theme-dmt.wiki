@@ -1,4 +1,4 @@
 Welcome to the TypeDoc DMT wiki.
 
 Topics:
-- Webserver required to host docs.
+- [Webserver Required to Serve Generated Docs](https://github.com/typhonjs-typedoc/typedoc-theme-dmt/wiki/Webserver-Required-To-Serve-Generated-Docs.)
